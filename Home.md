@@ -1,24 +1,26 @@
-# BudgetBite — Projektna dokumentacija
+# Programsko inžinjerstvo ak.god 2025./2026
 
 Dobrodošli na Wiki projekta **BudgetBite**, izrađenog u sklopu kolegija *Programsko inženjerstvo (FER, 2025.)*.
 
-## Struktura dokumentacije
-1. [Opis projektnog zadatka](1.--Opis-projektnog-zadatka)
-2. [Analiza zahtjeva](2.-Analiza-zahtjeva)
-3. [Specifikacija zahtjeva sustava](3.-Specifikacija-zahtjeva-sustava)
-4. [Arhitektura i dizajn sustava](4.-Arhitektura-i-dizajn-sustava)
-5. [Arhitektura komponenti i razmještaja](5.-Arhitektura-komponenata-i-razmještaja)
-6. [Ispitivanje programskog rješenja](6.-Ispitivanje-programskog-rješenja)
-7. [Tehnologije za implementaciju aplikacije](7.-Tehnologije-za-implementaciju-aplikacije)
-8. [Upute za puštanje u pogon](8.--Upute-za-puštanje-u-pogon)
-9. [Zaključak i budući rad](9.-Zaključak-i-budući-rad)
 
----
+## Sveučilište u Zagrebu
+## Fakultet elektrotehnike i računarstva
+# BudgetBite 
 
-- [Dnevnik promjena dokumentacije](A.-Dnevnik-promjena-dokumentacije)
-- [Popis literature](A.--Popis-literature)
-- [Prikaz aktivnosti grupe](B.-Prikaz-aktivnosti-grupe)
+Tim: <TG07.3>
 
----
+Ime tima: Žirafa
 
-🧠 *Svaka stranica dokumentacije dostupna je putem poveznica iznad. U nastavku možete dodavati sadržaj vezan uz arhitekturu, tehnologije i ispitivanje sustava.*
+Članovi tima: 
+
+| Ime člana | Područje rada |
+|:----------:|:------------:|
+| Vida Crnjak | Frontend |
+| Josip Ćulum | Backend |
+| Patrik Erceg | Backend|
+| Lorena Hrman | Dokumentacija + baza podataka|
+| Dunja Jakovac | Frontend |
+| Vida Šimunović| Frontend + dokumentacija|
+| Ivor Turkalj | Backend |
+
+Nastavnik: Vlado Sruk
