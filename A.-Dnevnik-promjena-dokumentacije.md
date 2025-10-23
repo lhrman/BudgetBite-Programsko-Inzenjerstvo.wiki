@@ -3,3 +3,5 @@
 | 0.1   | Napravljen prvi predložak                      | Lorena Hrman      | 21.10.2024. |
 | 0.2   | Konstrukcija dokumentacije i napravljen opis projektnog zadatka | Lorena Hrman | 22.10.2024. |
 | 0.3   | Dodana analiza zahtjeva                        | Vida Šimunović, Lorena Hrman | 23.10.2024. |
+| 0.4   | Revizija analize zahtjeva                        | Vida Šimunović | 23.10.2024. |
+| 0.5   | Dodan opis obrazaca uporabe i provjera uključenosti ključnih funkcionalnosti u obrasce uporabe                    | Vida Šimunović | 23.10.2024. |
