@@ -23,7 +23,7 @@
 * Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
 * Teme sastanka:
 > * Predstavljanje projekta, ideje i ciljeva
-> * Prezentiranje funckionalnih i nefunkcionalnih zahtejva
+> * Prezentiranje funkcionalnih i nefunkcionalnih zahtejva
 <hr>
 
 # Plan rada
