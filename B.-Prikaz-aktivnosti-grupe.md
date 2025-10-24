@@ -2,7 +2,7 @@
 
 
 1. sastanak
-* Datum: 10. listopada 2024.
+* Datum: 10. listopada 2025.
 * Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
 * Teme sastanka:
 > * Upoznavanje tima
@@ -11,12 +11,21 @@
 <hr>
 
 2. sastanak
-* Datum: 15. listopada 2024.
+* Datum: 15. listopada 2025.
 * Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
 * Teme sastanka:
 > * Određivanje funkcijskih i nefunkcijskih zahtjeva
 > * Podjela članova tima po zadacima
 <hr>
+
+3. sastanak
+* Datum: 24. listopada 2025.
+* Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
+* Teme sastanka:
+> * Predstavljanje projekta, ideje i ciljeva
+> * Prezentiranje funckionalnih i nefunkcionalnih zahtejva
+<hr>
+
 # Plan rada
 >
 
