@@ -24,14 +24,19 @@
 * Teme sastanka:
 > * Predstavljanje projekta, ideje i ciljeva
 > * Prezentiranje funkcionalnih i nefunkcionalnih zahtjeva
+
+
+4. sastanak
+* Datum: 2. studenoga 2025.
+* Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
+* Teme sastanka:
+> * Dogovor oko detalja arhitekture i dizajna sustava u sklopu pisanja jasnije dokumentacije
 <hr>
 
 # Plan rada
->
+*  Potrebno ubaciti.
 
 # Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
 
 |                                          | Vida Crnjak | Josip Ćulum | Patrik Erceg | Lorena Hrman | Dunja Jakovac | Vida Šimunović | Ivor Turkalj |
 | ---------------------------------------- | ------------ | ------------ | ------------- | -------------- | -------------- | ---------------- | ------------- |

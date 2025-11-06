@@ -6,3 +6,4 @@
 | 0.4   | Revizija analize zahtjeva                        | Vida Šimunović | 23.10.2025. |
 | 0.5   | Dodan opis obrazaca uporabe i provjera uključenosti ključnih funkcionalnosti u obrasce uporabe                    | Vida Šimunović | 23.10.2025. |
 | 0.6 | Dodan opis baze podataka | Lorena Hrman | 31.10.2025. | 
+| 0.7 | Dodan opis arhitekture i dizajn sustava| Lorena Hrman | 6.11.2025. | 
