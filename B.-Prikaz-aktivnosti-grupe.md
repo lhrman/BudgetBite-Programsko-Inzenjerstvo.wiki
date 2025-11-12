@@ -33,6 +33,15 @@
 > * Dogovor oko detalja arhitekture i dizajna sustava u sklopu pisanja jasnije dokumentacije
 <hr>
 
+
+5. sastanak
+* Datum: 8. studenoga 2025.
+* Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
+* Teme sastanka:
+> * Odabir dodatne funkcionalnosti za predstavljanje za prvu predaju
+<hr>
+
+
 # Plan rada
 *  Potrebno ubaciti.
 
@@ -40,31 +49,31 @@
 
 |                                          | Vida Crnjak | Josip Ćulum | Patrik Erceg | Lorena Hrman | Dunja Jakovac | Vida Šimunović | Ivor Turkalj |
 | ---------------------------------------- | ------------ | ------------ | ------------- | -------------- | -------------- | ---------------- | ------------- |
-| Upravljanje projektom                    | - | - | - | - | - | - | - |
-| Opis projektnog zadatka                  | - | - | - | - | - | - | - |
-| Funkcionalni zahtjevi                    | - | - | - | - | - | - | - |
-| Opis pojedinih obrazaca                  | - | - | - | - | - | - | - |
-| Dijagram obrazaca                        | - | - | - | - | - | - | - |
-| Sekvencijski dijagrami                   | - | - | - | - | - | - | - |
-| Opis ostalih zahtjeva                    | - | - | - | - | - | - | - |
-| Arhitektura i dizajn sustava             | - | - | - | - | - | - | - |
-| Baza podataka                            | - | - | - | - | - | - | - |
-| Dijagram razreda                         | - | - | - | - | - | - | - |
-| Dijagram stanja                          | - | - | - | - | - | - | - |
-| Dijagram aktivnosti                      | - | - | - | - | - | - | - |
-| Dijagram komponenti                      | - | - | - | - | - | - | - |
-| Dijagram razmještaja                     | - | - | - | - | - | - | - |
-| Tehnologije za implementaciju aplikacije | - | - | - | - | - | - | - |
-| Ispitivanje programskog rješenja         | - | - | - | - | - | - | - |
-| Upute za puštanje u pogon                | - | - | - | - | - | - | - |
-| Dnevnik sastajanja                       | - | - | - | - | - | - | - |
-| Zaključak i budući rad                   | - | - | - | - | - | - | - |
-| Popis literature                         | - | - | - | - | - | - | - |
-| Izradu aplikacije                        | - | - | - | - | - | - | - |
-| Izrada početne stranice                  | - | - | - | - | - | - | - |
-| Izrada baze podataka                     | - | - | - | - | - | - | - |
-| Spajanje s bazom podataka                | - | - | - | - | - | - | - |
-| Izrada prezentacije                      | - | - | - | - | - | - | - |
+| Upravljanje projektom                    | 4 sata         | 4 sata         | 4 sata   | 6 sati        | 4 sata        | 5 sati           | 4 sata      |
+| Opis projektnog zadatka                  | 2 sata          | 2 sata          | 2 sata     | 7 sati         | 2 sata       | 2 sata            | 3 sata       |
+| Funkcionalni zahtjevi                    | 1 sat           | 1 sat           | 1 sat    | 6 sati        | 1 sat       | 1 sat            | 3 sata      |
+| Opis pojedinih obrazaca                  | 0 sati          | 0 sati          | 0 sati    | 2 sata        | 0 sati       | 0 sati            | 5 sati      |
+| Dijagram obrazaca                        | 0 sati          | 0 sati          | 0 sati    | 3 sata        | 0 sati       | 0 sati             | 0 sati      |
+| Sekvencijski dijagrami                   | 0 sati          | 0 sati          | 0 sati    | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
+| Opis ostalih zahtjeva                    | 0 sati           | 0 sati           | 0 sati    | 0 sati       | 0 sat       | 0 sati            | 0 sati      |
+| Arhitektura i dizajn sustava             | 0 sati          | 0 sati          | 0 sati    | 10 sati       | 0 sati       | 0 sati             | 1 sat      |
+| Baza podataka                            | 2 sata          | 2 sata         | 1 sat    | 6 sati         | 0 sati       | 0 sati            | 2 sata      |
+| Dijagram razreda                         | 0 sati          | 0 sati          | 0 sati    | 0 sati       | 0 sati       | 0 sati            |0 sati       |
+| Dijagram stanja                          | 0 sati          | 0 sati          | 0 sati     | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
+| Dijagram aktivnosti                      | 0 sati          | 0 sati          | 0 sat    | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
+| Dijagram komponenti                      | 0 sati          | 0 sati          | i sati    | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
+| Dijagram razmještaja                     | 0 sati          | 0 sati          | 0 sati      | 0 sati         | 0 sati       | 0 sati             | 0 sati       |
+| Tehnologije za implementaciju aplikacije | 1 sat          | 1 sat           | 2 sata    | 4 sata        | 1 sat        | 1 sat            | 0 sati      |
+| Ispitivanje programskog rješenja         | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
+| Upute za puštanje u pogon                | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
+| Dnevnik sastajanja                       | 0 sati          | 0 sati          | 0 sati     | 1 sat         | 0 sati       | 0 sati             | 0 sati       |
+| Zaključak i budući rad                   | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
+| Popis literature                         | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
+| Izradu aplikacije                        | 3 sata         | 15 sati          | 17 sati    | 0 sati        | 3 sata       | 3 sata             | 16 sati       |
+| Izrada početne stranice                  | 16 sati         | 0 sati          | 0 sati    | 0 sati        | 15 sati       | 15 sati            | 0 sati      |
+| Izrada baze podataka                     | 1 sat           | 0 sati          | 0 sati    | 8 sati        | 1 sat       | 0 sati            | 0 sati      |
+| Spajanje s bazom podataka                | 1 sat          |  3 sata           | 3 sata     | 1 sat         | 1 sat        | 1 sat            | 3 sata       |
+| Izrada prezentacije                      | 0 sati          | 0 sati          | 0 sat      | 0 sati          | 0 sati         | 0 sati            | 0 sat        |
 
 
 
