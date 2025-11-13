@@ -43,7 +43,7 @@
 
 
 # Plan rada
-<img src="images/gant_1.pnf" width="20%">
+<img src="images/gant.png" width="80%">
 
 
 # Tablica aktivnosti
