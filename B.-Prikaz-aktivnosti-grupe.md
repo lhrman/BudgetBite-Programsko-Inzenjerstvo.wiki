@@ -43,7 +43,8 @@
 
 
 # Plan rada
-*  Potrebno ubaciti.
+<img src="images/gant_1.pnf" width="20%">
+
 
 # Tablica aktivnosti
 
