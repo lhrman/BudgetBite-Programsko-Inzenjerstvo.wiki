@@ -7,4 +7,6 @@
 | 0.5   | Dodan opis obrazaca uporabe i provjera uključenosti ključnih funkcionalnosti u obrasce uporabe                    | Vida Šimunović | 23.10.2025. |
 | 0.6 | Dodan opis baze podataka | Lorena Hrman | 31.10.2025. | 
 | 0.7 | Dodan opis arhitekture i dizajn sustava | Lorena Hrman | 6.11.2025. | 
-| 0.8 | Dodani dijagrami obrazaca uporabe i sekvencijski dijagrami  | Lorena Hrman | 10.11.2025. | 
+| 0.8 | Dodani dijagrami obrazaca uporabe  | Lorena Hrman | 10.11.2025. | 
+| 0.9 | Dodani ekvencijski dijagrami  | Vida Šimunović | 14.11.2025. | 
+| 1.0 | Dodani dijagram stanja, dijagram aktivnosti i dijagram razmještaja  | Lorena Hrman | 13.1.2025. | 

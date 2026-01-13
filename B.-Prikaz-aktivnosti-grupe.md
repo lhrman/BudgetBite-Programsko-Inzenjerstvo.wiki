@@ -33,12 +33,18 @@
 > * Dogovor oko detalja arhitekture i dizajna sustava u sklopu pisanja jasnije dokumentacije
 <hr>
 
-
 5. sastanak
 * Datum: 8. studenoga 2025.
 * Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, L.Hrman, D.Jakovac, V.Šimunović, I.Turkalj
 * Teme sastanka:
 > * Odabir dodatne funkcionalnosti za predstavljanje za prvu predaju
+<hr>
+
+6. sastanak
+* Datum: 7. siječnja  2025.
+* Prisustvovali: V.Crnjak, J.Ćulum, P.Erceg, D.Jakovac, V.Šimunović, I.Turkalj
+* Teme sastanka:
+> * Podjela poslova za daljni razvoj aplikacije
 <hr>
 
 
@@ -60,16 +66,16 @@
 | Arhitektura i dizajn sustava             | 0 sati          | 0 sati          | 0 sati    | 10 sati       | 0 sati       | 0 sati             | 1 sat      |
 | Baza podataka                            | 2 sata          | 2 sata         | 1 sat    | 6 sati         | 0 sati       | 0 sati            | 2 sata      |
 | Dijagram razreda                         | 0 sati          | 0 sati          | 0 sati    | 0 sati       | 0 sati       | 0 sati            |0 sati       |
-| Dijagram stanja                          | 0 sati          | 0 sati          | 0 sati     | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
-| Dijagram aktivnosti                      | 0 sati          | 0 sati          | 0 sat    | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
+| Dijagram stanja                          | 0 sati          | 0 sati          | 0 sati     | 3 sata        | 0 sati       | 0 sati            | 0 sati      |
+| Dijagram aktivnosti                      | 0 sati          | 0 sati          | 0 sat    | 2 sata        | 0 sati       | 0 sati            | 0 sati      |
 | Dijagram komponenti                      | 0 sati          | 0 sati          | i sati    | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
-| Dijagram razmještaja                     | 0 sati          | 0 sati          | 0 sati      | 0 sati         | 0 sati       | 0 sati             | 0 sati       |
+| Dijagram razmještaja                     | 0 sati          | 0 sati          | 0 sati      | 1 sat         | 0 sati       | 0 sati             | 0 sati       |
 | Tehnologije za implementaciju aplikacije | 1 sat          | 1 sat           | 2 sata    | 4 sata        | 1 sat        | 1 sat            | 0 sati      |
 | Ispitivanje programskog rješenja         | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
 | Upute za puštanje u pogon                | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
 | Dnevnik sastajanja                       | 0 sati          | 0 sati          | 0 sati     | 1 sat         | 0 sati       | 0 sati             | 0 sati       |
 | Zaključak i budući rad                   | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
-| Popis literature                         | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
+| Popis literature                         | 0 sati          | 0 sati          | 0 sati     | 0.2 sati         | 0 sati       | 0 sati            | 0 sati       |
 | Izradu aplikacije                        | 3 sata         | 15 sati          | 17 sati    | 0 sati        | 3 sata       | 3 sata             | 16 sati       |
 | Izrada početne stranice                  | 16 sati         | 0 sati          | 0 sati    | 0 sati        | 15 sati       | 15 sati            | 0 sati      |
 | Izrada baze podataka                     | 1 sat           | 0 sati          | 0 sati    | 8 sati        | 1 sat       | 0 sati            | 0 sati      |
