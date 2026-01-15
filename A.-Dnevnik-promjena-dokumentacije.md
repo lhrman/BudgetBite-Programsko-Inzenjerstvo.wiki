@@ -10,3 +10,6 @@
 | 0.8 | Dodani dijagrami obrazaca uporabe  | Lorena Hrman | 10.11.2025. | 
 | 0.9 | Dodani ekvencijski dijagrami  | Vida Šimunović | 14.11.2025. | 
 | 1.0 | Dodani dijagram stanja, dijagram aktivnosti i dijagram razmještaja  | Lorena Hrman | 13.1.2025. | 
+| 1.1 | Dio uputa za puštanje u pogon  | Lorena Hrman | 14.1.2025. |
+
+
