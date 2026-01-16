@@ -6,3 +6,4 @@
 6. React Reference Overview, https://react.dev/reference/react
 7. Node.js API, https://nodejs.org/api/all.html
 8. Nodemailer https://nodemailer.com
+9. Playwright https://playwright.dev/docs/codegen

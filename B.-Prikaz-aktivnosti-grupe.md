@@ -70,14 +70,14 @@
 | Dijagram aktivnosti                      | 0 sati          | 0 sati          | 0 sat    | 2 sata        | 0 sati       | 0 sati            | 0 sati      |
 | Dijagram komponenti                      | 0 sati          | 0 sati          | i sati    | 0 sati        | 0 sati       | 0 sati            | 0 sati      |
 | Dijagram razmještaja                     | 0 sati          | 0 sati          | 0 sati      | 1 sat         | 0 sati       | 0 sati             | 0 sati       |
-| Tehnologije za implementaciju aplikacije | 1 sat          | 1 sat           | 2 sata    | 4 sata        | 1 sat        | 1 sat            | 0 sati      |
-| Ispitivanje programskog rješenja         | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
-| Upute za puštanje u pogon                | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
-| Dnevnik sastajanja                       | 0 sati          | 0 sati          | 0 sati     | 1 sat         | 0 sati       | 0 sati             | 0 sati       |
+| Tehnologije za implementaciju aplikacije | 1 sat          | 1 sat           | 2 sata    | 5 sati        | 1 sat        | 1 sat            | 0 sati      |
+| Ispitivanje programskog rješenja         | 0 sati          | 0 sati          | 0 sati     | 9 sati         | 0 sati       | 0 sati            | 0 sati       |
+| Upute za puštanje u pogon                | 0 sati          | 0 sati          | 0 sati     | 2 sata         | 0 sati       | 0 sati            | 0 sati       |
+| Dnevnik sastajanja                       | 0 sati          | 0 sati          | 0 sati     | 0.5 sati         | 0 sati       | 0 sati             | 0 sati       |
 | Zaključak i budući rad                   | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
 | Popis literature                         | 0 sati          | 0 sati          | 0 sati     | 0.2 sati         | 0 sati       | 0 sati            | 0 sati       |
-| Izradu aplikacije                        | 3 sata         | 15 sati          | 17 sati    | 0 sati        | 3 sata       | 3 sata             | 16 sati       |
-| Izrada početne stranice                  | 16 sati         | 0 sati          | 0 sati    | 0 sati        | 15 sati       | 15 sati            | 0 sati      |
+| Izradu aplikacije                        | 38 sata         | 35 sati          | 32 sati    | 0 sati        | 30 sata       | 29 sata             | 36 sati       |
+| Izrada početne stranice                  | 19 sati         | 8 sati          | 6 sati    | 0 sati        | 17 sati       | 18 sati            | 5 sati      |
 | Izrada baze podataka                     | 1 sat           | 0 sati          | 0 sati    | 8 sati        | 1 sat       | 0 sati            | 0 sati      |
 | Spajanje s bazom podataka                | 1 sat          |  3 sata           | 3 sata     | 1 sat         | 1 sat        | 1 sat            | 3 sata       |
 | Izrada prezentacije                      | 0 sati          | 0 sati          | 0 sat      | 0 sati          | 0 sati         | 0 sati            | 0 sat        |
