@@ -11,5 +11,6 @@
 | 0.9 | Dodani ekvencijski dijagrami  | Vida Šimunović | 14.11.2025. | 
 | 1.0 | Dodani dijagram stanja, dijagram aktivnosti i dijagram razmještaja  | Lorena Hrman | 13.1.2025. | 
 | 1.1 | Dio uputa za puštanje u pogon  | Lorena Hrman | 14.1.2025. |
+| 1.2 | Ispitivanje programskog rješenja | Lorena Hrman | 15.1.2025. |
 
 
