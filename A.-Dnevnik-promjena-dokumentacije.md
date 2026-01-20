@@ -12,5 +12,4 @@
 | 1.0 | Dodani dijagram stanja, dijagram aktivnosti i dijagram razmještaja  | Lorena Hrman | 13.1.2025. | 
 | 1.1 | Dio uputa za puštanje u pogon  | Lorena Hrman | 14.1.2025. |
 | 1.2 | Ispitivanje programskog rješenja | Lorena Hrman | 15.1.2025. |
-
-
+| 1.3 | Napisan zaključak i budući rad.| Lorena Hrman | 20.1.2025. |
