@@ -76,7 +76,7 @@
 | Dnevnik sastajanja                       | 0 sati          | 0 sati          | 0 sati     | 0.5 sati         | 0 sati       | 0 sati             | 0 sati       |
 | Zaključak i budući rad                   | 0 sati          | 0 sati          | 0 sati     | 1 sat         | 0 sati       | 0 sati            | 0 sati       |
 | Popis literature                         | 0 sati          | 0 sati          | 0 sati     | 0.2 sati         | 0 sati       | 0 sati            | 0 sati       |
-| Izradu aplikacije                        | 43 sata         | 45 sati          | 41 sat    | 0 sati        | 39 sati       | 42 sata             | 52 sati       |
+| Izradu aplikacije                        | 43 sata         | 45 sati          | 41 sat    | 0 sati        | 39 sati       | 42 sata             | 52 sata       |
 | Izrada početne stranice                  | 20 sati         | 8 sati          | 8 sati    | 0 sati        | 17 sati       | 18 sati            | 5 sati      |
 | Izrada baze podataka                     | 1 sat           | 0 sati          | 0 sati    | 15 sati        | 1 sat       | 0 sati            | 0 sati      |
 | Spajanje s bazom podataka                | 0 sati          | 5 sati           | 3 sata     | 0 sati         | 0 sati        | 0 sati            | 3 sata       |
@@ -89,4 +89,12 @@
 
 # Kjučni izazovi i rješenja
 
+Jedan od glavnih izazova bio je rad s novim razvojnim okruženjima i servisima poput Reacta, Node.js-a, Rendera i Railwaya, što je u početku usporilo napredak projekta. Iako je to zahtijevalo dodatno vrijeme za učenje, pokazalo se kao pozitivan izazov jer smo stekli vrijedna nova znanja. Rješenje je bilo kontinuirano učenje, istraživanje dokumentacije i međusobna pomoć unutar tima. 
 
+Drugi značajan izazov bio je nestabilan rad backend poslužitelja, zbog čega je dolazilo do rušenja aplikacije i promjena porta s početnog 3001 na konačni 3005. Taj problem riješen je prilagodbom konfiguracije sustava i pravilnim postavljanjem varijabli okruženja.
+
+Treći izazov odnosio se na procjenu vremena potrebnog za razvoj. Pokazalo se da su zadaci često zahtijevali više vremena nego što se očekivalo zbog nepredviđenih problema i ispravaka grešaka. Rješenje je bilo fleksibilno prilagođavanje plana rada i bolja organizacija zadataka.
+
+Izazov je predstavljalo i povezivanje različitih komponenti sustava u jednu funkcionalnu cjelinu, no taj je problem uspješno riješen postupnom integracijom, jasno definiranim API sučeljima i kontinuiranim testiranjem.
+
+Projekt nam je pružio realan uvid u stvarna radna okruženja te značajno doprinio stjecanju iskustva koje će nam koristiti u budućim akademskim i profesionalnim izazovima.
