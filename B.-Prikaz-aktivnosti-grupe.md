@@ -85,8 +85,12 @@
 
 
 # Dijagram pregleda promjena 
-
-
+<img src="images/Contributors/d-jkv&apos;s Commits.png" width="60%">
+<img src="images/Contributors/ercegpatrik&apos;s Commits.png" width="60%">
+<img src="images/Contributors/ivorturkalj&apos;s Commits.png"  width="60%">
+<img src="images/Contributors/jculum7&apos;s Commits.png" width= "60%">
+<img src="images/Contributors/vidacrnjak&apos;s Commits.png" width="60%">
+<img src="images/Contributors/lhrman&apos;s Commits.png" width="60%">
 # Kjučni izazovi i rješenja
 
 Jedan od glavnih izazova bio je rad s novim razvojnim okruženjima i servisima poput Reacta, Node.js-a, Rendera i Railwaya, što je u početku usporilo napredak projekta. Iako je to zahtijevalo dodatno vrijeme za učenje, pokazalo se kao pozitivan izazov jer smo stekli vrijedna nova znanja. Rješenje je bilo kontinuirano učenje, istraživanje dokumentacije i međusobna pomoć unutar tima. 

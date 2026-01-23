@@ -13,3 +13,4 @@
 | 1.1 | Dio uputa za puštanje u pogon  | Lorena Hrman | 14.1.2025. |
 | 1.2 | Ispitivanje programskog rješenja | Lorena Hrman | 15.1.2025. |
 | 1.3 | Napisan zaključak i budući rad.| Lorena Hrman | 20.1.2025. |
+| 1.4 | Dodan dijagram komponenti | Lorena Hrman | 23.1.2025. |
